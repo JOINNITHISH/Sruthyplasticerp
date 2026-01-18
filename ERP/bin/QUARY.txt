@@ -1,0 +1,24 @@
+
+CREATE proc pr_get_Material_Issued_Details_FIFO    
+@Route_Card_ID int ,
+@CS_Barcode varchar(50)   
+as    
+begin    
+    
+declare @Date datetime
+select @Date = CS_CreatedDate from Current_Stock where CS_Barcode = @CS_Barcode
+
+select     
+CS_iID,    
+CS_Barcode as Barcode,    
+CS_Part_No as [Part No],    
+CS_Part_Name as [Part Name],    
+CS_Lot_No as [LOT No],    
+CS_Lot_Date as [Lot Date],    
+abs(CS_Qty) as Qty,    
+'kG' as UOM    
+    
+from Current_Stock  where CS_RouteCardNo=@Route_Card_ID    
+ and CS_Status ='a'  
+ and CS_CreatedDate < @Date
+end

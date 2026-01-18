@@ -1,0 +1,244 @@
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe.config
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\Maintanence_Printing_Tool.Help.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\Asset_Tracking_System.common.Settings.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\MyData.Login.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Main.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Transaction.BOM_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Contributor_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Master.CurrecyMaster.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ItemMaster.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Supplier_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Branch_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Category_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Department_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Designation_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Employee_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Shift_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Plant_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Machine_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ModelMaster.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Type.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.PaymentTerms.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Store_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UOM_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Master_Menu.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Menu_Master.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Properties.Resources.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Reports.ReportMenu.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Transaction.RightsMaster.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Settiings.Setting_Menu.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UserMaster.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\Genuine_ERP.csproj.GenerateResource.Cache
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.pdb
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\DevComponents.DotNetBar2.dll
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\office.dll
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Vbe.Interop.dll
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.xml
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\bin\Debug\office.xml
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.exe
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.pdb
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order.resources
+C:\Users\User-2\Documents\Visual Studio 2008\Projects\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Transaction_Menu.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe.config
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.exe
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.pdb
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.pdb
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Interop.zkemkeeper.dll
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\WebCam_Capture.dll
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\office.dll
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\office.xml
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\ResolveAssemblyReference.cache
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Maintanence_Printing_Tool.Help.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Asset_Tracking_System.common.Settings.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\MyData.Login.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Main.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Transaction.BOM_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Contributor_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Master.CurrecyMaster.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ItemMaster.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Supplier_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Branch_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Category_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Department_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Designation_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Employee_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Shift_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Plant_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Machine_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ModelMaster.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Type.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.PaymentTerms.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Store_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UOM_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Master_Menu.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Menu_Master.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Properties.Resources.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Reports.ReportMenu.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Transaction.RightsMaster.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Settiings.Setting_Menu.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UserMaster.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Transaction_Menu.resources
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Genuine_ERP.csproj.GenerateResource.Cache
+D:\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Mold_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe.config
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.pdb
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.dll
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\office.dll
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Vbe.Interop.dll
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.xml
+E:\New folder\Genuine_ERP\Genuine_ERP\bin\Debug\office.xml
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\ResolveAssemblyReference.cache
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Apprval_Menu.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Suppliers_Approval.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ApprovalSuppliers.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\Maintanence_Printing_Tool.Help.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\Asset_Tracking_System.common.Settings.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\MyData.Login.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Main.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Transaction.BOM_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Contributor_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Mold_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Master.CurrecyMaster.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ItemMaster.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Supplier_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Branch_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Category_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Department_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Designation_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Employee_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Shift_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Plant_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Machine_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ModelMaster.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Type.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.PaymentTerms.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Store_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UOM_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Master_Menu.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Menu_Master.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Properties.Resources.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Reports.ReportMenu.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Transaction.RightsMaster.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Settiings.Setting_Menu.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UserMaster.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order_Approval.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Transaction_Menu.resources
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\Genuine_ERP.csproj.GenerateResource.Cache
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.exe
+E:\New folder\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.pdb
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe.config
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.exe
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.pdb
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.pdb
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\office.dll
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\bin\Debug\office.xml
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\ResolveAssemblyReference.cache
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Apprval_Menu.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Suppliers_Approval.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ApprovalSuppliers.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\Maintanence_Printing_Tool.Help.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\Asset_Tracking_System.common.Settings.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\MyData.Login.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Main.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Transaction.BOM_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Contributor_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Mold_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Master.CurrecyMaster.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ItemMaster.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Supplier_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Branch_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Category_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Department_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Designation_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Employee_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Shift_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Plant_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Machine_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ModelMaster.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Type.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.PaymentTerms.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Store_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UOM_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Master_Menu.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Menu_Master.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Properties.Resources.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Reports.ReportMenu.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Transaction.RightsMaster.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Settiings.Setting_Menu.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UserMaster.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order_Approval.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Transaction_Menu.resources
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\Genuine_ERP.csproj.GenerateResource.Cache
+D:\Daily BackUp\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order_Amendment.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe.config
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.exe
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.pdb
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.exe
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\CRM_App.pdb
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Interop.zkemkeeper.dll
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\WebCam_Capture.dll
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\office.dll
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\bin\Debug\office.xml
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\ResolveAssemblyReference.cache
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Apprval_Menu.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ApprovalSuppliers.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Maintanence_Printing_Tool.Help.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Asset_Tracking_System.common.Settings.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\MyData.Login.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Main.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Transaction.BOM_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Contributor_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Mold_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Electronika.Master.CurrecyMaster.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ItemMaster.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Supplier_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Branch_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Category_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Department_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Designation_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Employee_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Shift_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Plant_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Machine_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ModelMaster.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Item_Type.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.PaymentTerms.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Store_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UOM_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Master.Master_Menu.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.Menu_Master.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Properties.Resources.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Reports.ReportMenu.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Transaction.RightsMaster.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\GenuineHR.Settiings.Setting_Menu.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.UserMaster.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order_Amendment.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order_Approval.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Purchase_Order.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\CRM_App.Transaction.Transaction_Menu.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\Genuine_ERP.csproj.GenerateResource.Cache
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ApprovalCustomers.resources
+D:\DAILY BACKUP\Stanson_PlastisERP\Genuine_ERP\Genuine_ERP\obj\Debug\LarchERP.Master.ApprovalMaterials.resources
